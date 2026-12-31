@@ -1,0 +1,24 @@
+# include <stdio.h>
+int main ()
+{
+printf("hello world")
+return 0;
+}
+
+-----------------------------
+-----------------------------
+1. Preprocessor: handles directives before compilation
+# : preprocessor directive
+include: include header file
+<stdio.h> : std input /ouput file
+---------------------------------------------------------
+2. Header file: declaration of lib functions and other interfaces.
+------------------------------------------------------------------
+3. printf: function used to print values to screen 
+-----------------------------------------------------------------
+4. return 0: returns int value from main 
+sucessful termination of code
+------------------------------------------------------------------
+5. main function:
+start point of function 
+-----------------------------------------------------------------
